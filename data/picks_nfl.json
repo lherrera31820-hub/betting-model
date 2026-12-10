@@ -1,6 +1,17 @@
 {
-  "status": "no_data",
-  "reason": "no NFL games scheduled for 2026-12-08 (likely off-season)",
+  "status": "ok",
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-10T03:52:09Z",
+  "date_display": "2026-12-10",
   "sport": "NFL",
-  "generated_at": "2026-12-08T23:53:07Z"
+  "bankroll": 1000.0,
+  "performance": {
+    "roi": 0.0,
+    "win_rate": 0.0,
+    "settled_bets": 0,
+    "avg_clv": 0.0
+  },
+  "bet_type_mode": "both",
+  "picks": [],
+  "combinations": []
 }
